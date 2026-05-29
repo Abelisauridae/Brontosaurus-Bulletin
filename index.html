@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Brontosaurus Bulletin: an interactive, source-led reading room for the thunder lizard name, Apatosaurus synonymy, museum mounts, robust apatosaurine anatomy and the 2015 Brontosaurus revival."
+    />
+    <title>Brontosaurus Bulletin | The Thunder Lizard Name File</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./data/brontosaurus-bulletin-data.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to the bulletin</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Brontosaurus Bulletin home">
+        <span>BRONTOSAURUS BULLETIN</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#specimens">Specimens</a>
+        <a href="#skeleton">Skeleton</a>
+        <a href="#measure">Scale</a>
+        <a href="#bite">Feeding</a>
+        <a href="#growth">Growth</a>
+        <a href="#quarries">Quarries</a>
+        <a href="#taxonomy">Taxonomy</a>
+        <a href="#bibliography">Bibliography</a>
+      </nav>
+      <a class="header-action" href="#specimens">Open the bulletin</a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <h1>Brontosaurus<br />Bulletin</h1>
+          <p class="hero-summary">The thunder lizard was never just a mistake.</p>
+          <p class="hero-body">
+            A source-led name file for the sauropod that vanished from formal
+            taxonomy, survived in public memory, and returned to scientific
+            use after a specimen-by-specimen revision of diplodocids.
+          </p>
+          <div class="hero-actions">
+            <a class="button-primary" href="#specimens">Enter the name file</a>
+            <a class="button-secondary" href="#taxonomy">Read the corrections</a>
+          </div>
+          <div class="hero-facts" id="hero-facts"></div>
+        </div>
+        <figure class="hero-media plate">
+          <img
+            src="./assets/hero-reconstruction.png"
+            alt="Illustrated life reconstruction of a robust adult Brontosaurus standing in a Morrison Formation floodplain with the full body and tail visible."
+          />
+          <figcaption>
+            Life reconstruction. Skin, color and posture are interpretive;
+            the robust neck, deep body, columnar limbs and long tail follow
+            apatosaurine skeletal evidence.
+          </figcaption>
+        </figure>
+      </section>
+
+      <aside class="reading-key" aria-label="How to read the evidence">
+        <div>
+          <p class="overline">Reading key</p>
+          <h2>A popular name can be wrong, useful, or scientifically revived.</h2>
+        </div>
+        <div class="key-items" id="evidence-key"></div>
+      </aside>
+
+      <section class="text-section specimen-section" id="specimens">
+        <div class="section-heading">
+          <p class="section-number">01 / Name file</p>
+          <h2>The fossils behind the headline</h2>
+          <p>
+            <em>Brontosaurus</em> is a specimen story before it is a culture
+            story: Marsh's names, Riggs's revision, museum mounts and the 2015
+            diplodocid analysis all depend on which bones are compared.
+          </p>
+        </div>
+        <div class="specimen-layout">
+          <div class="shelf" id="specimen-switch" aria-label="Choose a specimen"></div>
+          <article class="dossier" id="specimen-detail"></article>
+        </div>
+        <div class="discovery-strip" id="specimen-timeline"></div>
+      </section>
+
+      <section class="text-section skeleton-section" id="skeleton">
+        <div class="section-heading">
+          <p class="section-number">02 / Skeletal reader</p>
+          <h2>Reading a thunder lizard</h2>
+          <p>
+            Brontosaurus belongs close to Apatosaurus, not Diplodocus. The
+            animal reads as a heavier apatosaurine: deeper neck, robust torso,
+            strong limbs and a long balancing tail.
+          </p>
+        </div>
+        <div class="skeleton-layout">
+          <figure class="skeleton-plate">
+            <img
+              src="./assets/skeleton-study.png"
+              alt="Illustrated full lateral Brontosaurus skeletal reconstruction with robust neck, deep body, four columnar limbs and complete long tail."
+            />
+            <div class="hotspot-layer" id="anatomy-hotspots"></div>
+            <figcaption>
+              Reconstructed skeletal mount, not one untouched articulated
+              fossil. Skull and soft-tissue readings are conservative and
+              comparison-based.
+            </figcaption>
+          </figure>
+          <article class="reader-panel" id="anatomy-detail"></article>
+        </div>
+      </section>
+
+      <section class="text-section measure-section" id="measure">
+        <div class="section-heading">
+          <p class="section-number">03 / Scale and build</p>
+          <h2>Massive, but not the longest</h2>
+          <p>
+            Brontosaurus is famous for its name, but anatomically it matters
+            because it is not just Diplodocus with different stationery. Size
+            readings are specimen-based and model-dependent.
+          </p>
+        </div>
+        <div class="measure-layout">
+          <article class="mass-panel">
+            <div class="choice-row" id="mass-switch"></div>
+            <svg
+              class="mass-chart"
+              id="mass-chart"
+              viewBox="0 0 720 230"
+              role="img"
+              aria-label="Length readings for selected Brontosaurus and apatosaurine taxa"
+            ></svg>
+            <div id="mass-detail" class="mass-detail"></div>
+          </article>
+          <aside class="motion-panel">
+            <h3>Functional readings</h3>
+            <div id="motion-readings"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="text-section bite-section" id="bite">
+        <div class="section-heading">
+          <p class="section-number">04 / Feeding evidence</p>
+          <h2>Not a monster skull story</h2>
+          <p>
+            Early mounts helped cement the wrong visual memory of sauropod
+            heads. This section keeps the focus on conservative apatosaurine
+            feeding evidence: peg teeth, jaw fragments and posture limits.
+          </p>
+        </div>
+        <div class="bite-layout">
+          <article class="bite-notes">
+            <div class="choice-row stacked" id="bite-switch"></div>
+            <div id="bite-detail"></div>
+          </article>
+          <figure class="bite-media">
+            <img
+              src="./assets/feeding-evidence.png"
+              alt="Illustrative Brontosaurus feeding evidence plate with anterior jaw fragments, peg teeth and plant impressions."
+            />
+            <figcaption>
+              Illustrative apatosaurine feeding plate. It is not a claimed
+              Brontosaurus skull photograph and avoids a dramatic monster-skull
+              silhouette.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="text-section growth-section" id="growth">
+        <div class="section-heading">
+          <p class="section-number">05 / Growth and association</p>
+          <h2>Specimens change as they grow</h2>
+          <p>
+            The Brontosaurus revival depends on subtle skeletal characters, so
+            growth stage, missing bones and associated material all matter.
+            Juvenile-looking specimens cannot be read as simple scale models
+            of adults.
+          </p>
+        </div>
+        <div class="growth-layout">
+          <article class="growth-graph">
+            <svg
+              id="growth-chart"
+              viewBox="0 0 780 410"
+              role="img"
+              aria-label="Conceptual Brontosaurus growth and taxonomic evidence trajectory"
+            ></svg>
+            <p class="chart-note">
+              Conceptual guide to ontogeny and specimen completeness, not a
+              new growth curve for Brontosaurus.
+            </p>
+          </article>
+          <article class="growth-reader">
+            <div class="choice-row stacked" id="growth-switch"></div>
+            <div id="growth-detail"></div>
+            <aside class="revision-note">
+              <p class="overline">Skull caution</p>
+              <p>
+                Many classic sauropod mounts carried skulls that did not match
+                their bodies. This bulletin treats skull reconstructions as
+                comparison-based unless a source ties cranial material directly
+                to the relevant taxon.
+              </p>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <section class="text-section setting-section" id="quarries">
+        <div class="section-heading">
+          <p class="section-number">06 / Fossil ground</p>
+          <h2>Where the bulletin was filed</h2>
+          <p>
+            The name dispute began in the Morrison Formation's famous quarries,
+            then moved into museum halls, catalogues and classification tables.
+            Locality and institution are part of the evidence.
+          </p>
+        </div>
+        <div class="setting-layout">
+          <div class="formation-switch" id="formation-switch"></div>
+          <article class="formation-detail" id="formation-detail"></article>
+          <aside class="range-map" aria-label="Schematic Brontosaurus fossil localities">
+            <p class="overline">Selected records</p>
+            <div class="map-line">
+              <span class="site wyoming">Como Bluff<br /><small>Wyoming</small></span>
+              <span class="site utah">Dinosaur Monument<br /><small>Utah</small></span>
+              <span class="site colorado">Museum halls<br /><small>New York / Chicago</small></span>
+            </div>
+            <p class="map-note">
+              Selected place-and-institution guide. It is not a complete
+              occurrence map.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="text-section debate-section" id="appearance">
+        <div class="section-heading">
+          <p class="section-number">07 / Public reconstruction</p>
+          <h2>Why the wrong name lasted</h2>
+          <p>
+            Scientific synonymy did not erase Brontosaurus from the public
+            imagination. The name had a perfect sound, visible mounts and a
+            simple story: thunder lizard.
+          </p>
+        </div>
+        <div class="debate-layout">
+          <div class="debate-switch" id="appearance-switch"></div>
+          <article class="folio" id="appearance-detail"></article>
+        </div>
+      </section>
+
+      <section class="text-section taxonomy-section" id="taxonomy">
+        <div class="section-heading">
+          <p class="section-number">08 / Taxonomy in motion</p>
+          <h2>A name struck out, then restored</h2>
+          <p>
+            The central bulletin is not "science was wrong." It is more
+            interesting: priority, synonymy and character sampling changed how
+            workers drew the line between Apatosaurus and Brontosaurus.
+          </p>
+        </div>
+        <div class="taxonomy-layout">
+          <div class="paper-trail" id="taxonomy-switch"></div>
+          <article class="taxonomy-folio" id="taxonomy-detail"></article>
+        </div>
+      </section>
+
+      <section class="text-section bibliography-section" id="bibliography">
+        <div class="section-heading">
+          <p class="section-number">09 / Annotated bibliography</p>
+          <h2>Follow the paper trail</h2>
+          <p>
+            Original descriptions, museum histories and peer-reviewed
+            taxonomic revisions support the claims in this bulletin. Updated
+            <span id="updated-date"></span>.
+          </p>
+        </div>
+        <div class="bibliography-layout">
+          <div class="source-list" id="source-list"></div>
+          <aside class="topic-index">
+            <p class="overline">Browse by topic</p>
+            <div id="source-filter"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-brand">BRONTOSAURUS BULLETIN</p>
+      <p>
+        Reconstructions are illustrative. Evidence labels separate fossils,
+        modeled readings and classification arguments.
+      </p>
+      <a href="#top">Return to the front page</a>
+    </footer>
+  </body>
+</html>
